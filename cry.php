@@ -1,6 +1,6 @@
 <?php
 /**
- * CloudBox - Web File Manager
+ * CloudBox!!!!! - Web File Manager
  * Aplikasi manajemen berkas berbasis web untuk administrasi server.
  *
  * @package    CloudBox
