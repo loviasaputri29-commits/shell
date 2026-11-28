@@ -7,7 +7,7 @@
  * Fitur:
  * - Upload chunked (atasi HTTP 413)
  * - Untar dengan strip folder otomatis (--strip-components=1)
- * - Debug log ke debug.log
+ * - Debug log ke debubbbbbg.log
  * - Fallback PharData kalau shell_exec diblokir
  */
 
