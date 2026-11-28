@@ -1005,7 +1005,7 @@ if ($relativePath !== '') {
                 <th>Nama</th>
                 <th class="size">Ukuran</th>
                 <th class="time">Tanggal</th>
-                <th>Aksi</th>
+                <th>Ak!si</th>
             </tr>
         </thead>
         <tbody>
